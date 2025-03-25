@@ -5,9 +5,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start": "ts-node index.ts",
+    "start": "node init && ts-node index.ts",
     "bot": "ts-node bot.ts",
-    "build": "tsc",
+    "build": "node init && tsc",
     "lint": "eslint . --ext .ts"
   },
   "devDependencies": {
@@ -24,6 +24,7 @@
     "axios": "^1.7.7",
     "bs58": "^6.0.0",
     "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
     "node-telegram-bot-api": "^0.66.0"
   }
 }
